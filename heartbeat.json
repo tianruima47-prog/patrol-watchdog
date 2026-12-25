@@ -1,11 +1,11 @@
 {
  "status": "completed",
- "mode": "manual",
+ "mode": "scheduled",
  "exit_code": 0,
  "note": "",
- "started_at": "2026-12-25T11:29:14+08:00",
- "updated_at": "2026-12-25T11:29:31+08:00",
- "last_completed_at": "2026-12-25T11:29:31+08:00",
- "last_scheduled_completed_at": null,
- "reported_at": "2026-12-25T11:29:31+08:00"
+ "started_at": "2026-12-25T12:00:05+08:00",
+ "updated_at": "2026-12-25T12:00:56+08:00",
+ "last_completed_at": "2026-12-25T12:00:56+08:00",
+ "last_scheduled_completed_at": "2026-12-25T12:00:56+08:00",
+ "reported_at": "2026-12-25T12:00:56+08:00"
 }
