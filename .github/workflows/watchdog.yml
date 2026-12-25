@@ -1,0 +1,38 @@
+name: patrol-watchdog
+
+on:
+  schedule:
+    # 每 30 分钟一次（UTC，避开整点拥堵）；作为独立于巡检机的第二地检查
+    - cron: "9,39 * * * *"
+  workflow_dispatch:
+    inputs:
+      simulate_stale:
+        description: "演练：强制判定为失联（发【演练】消息，下一轮恢复正常后自动发恢复消息并关 Issue）"
+        type: boolean
+        default: false
+      dry_run:
+        description: "只判定与打印，不发送消息/不改 Issue/不写状态"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: patrol-watchdog
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check patrol heartbeat
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
+          DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
+          SIMULATE_STALE: ${{ inputs.simulate_stale && '1' || '' }}
+        run: python3 watchdog.py
