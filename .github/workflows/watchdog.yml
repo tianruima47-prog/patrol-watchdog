@@ -33,6 +33,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
+          MAX_GAP_MIN: "210"
           DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
           SIMULATE_STALE: ${{ inputs.simulate_stale && '1' || '' }}
         run: python3 watchdog.py

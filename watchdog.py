@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """跨机看门狗（GitHub Actions）：独立于巡检机器运行，读仓库内 heartbeat.json 判断巡检是否失联/卡死。
 
-- 失联：距上次成功巡检 > MAX_GAP_MIN 分钟（默认 150；2 小时周期留 30 分钟余量）
+- 失联：距上次成功巡检 > MAX_GAP_MIN 分钟（默认 210；夜间最长 3 小时节点 + 30 分钟余量）
 - 卡死：心跳 status=running 且 updated_at 超过 STUCK_MIN 分钟（默认 40）
 - 异常：飞书群机器人文本告警 + 建 GitHub Issue（GitHub 会给仓库所有者发邮件）；恢复：发恢复消息 + 关 Issue
 - 状态存 watchdog_state.json：alert_open / opened_at / last_alert_at / issue_number
@@ -11,7 +11,7 @@
   GITHUB_TOKEN       Actions 注入的 token（contents / issues 写权限）
   GITHUB_REPOSITORY  owner/repo
   FEISHU_WEBHOOK     飞书群机器人 webhook（缺省则只建 Issue）
-  MAX_GAP_MIN / STUCK_MIN / REMIND_MIN（默认 150 / 40 / 240）
+  MAX_GAP_MIN / STUCK_MIN / REMIND_MIN（默认 210 / 40 / 240）
   DRY_RUN=1          只打印判定与消息，不发送、不改 Issue、不写状态
   SIMULATE_STALE=1   演练：强制判定失联（消息带【演练】）
 """
@@ -29,7 +29,7 @@ REPO = os.environ.get("GITHUB_REPOSITORY", "")
 FEISHU = os.environ.get("FEISHU_WEBHOOK", "")
 DRY = os.environ.get("DRY_RUN", "") in ("1", "true", "True")
 SIM = os.environ.get("SIMULATE_STALE", "") in ("1", "true", "True")
-MAX_GAP = float(os.environ.get("MAX_GAP_MIN", "150"))
+MAX_GAP = float(os.environ.get("MAX_GAP_MIN", "210"))
 STUCK = float(os.environ.get("STUCK_MIN", "40"))
 REMIND = float(os.environ.get("REMIND_MIN", "240"))
 HB_PATH = "heartbeat.json"
