@@ -1,11 +1,11 @@
 {
- "status": "failed",
+ "status": "completed",
  "mode": "manual",
- "exit_code": 1,
+ "exit_code": 0,
  "note": "",
- "started_at": "2026-12-25T10:27:09+08:00",
- "updated_at": "2026-12-25T10:27:09+08:00",
- "last_completed_at": "2026-12-25T10:13:48+08:00",
+ "started_at": "2026-12-25T10:27:23+08:00",
+ "updated_at": "2026-12-25T10:27:34+08:00",
+ "last_completed_at": "2026-12-25T10:27:34+08:00",
  "last_scheduled_completed_at": null,
- "reported_at": "2026-12-25T10:27:09+08:00"
+ "reported_at": "2026-12-25T10:27:34+08:00"
 }
