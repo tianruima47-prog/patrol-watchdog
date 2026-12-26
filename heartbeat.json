@@ -3,9 +3,9 @@
  "mode": "scheduled",
  "exit_code": 0,
  "note": "",
- "started_at": "2026-12-26T23:14:05+08:00",
- "updated_at": "2026-12-26T23:16:48+08:00",
- "last_completed_at": "2026-12-26T23:16:48+08:00",
- "last_scheduled_completed_at": "2026-12-26T23:16:48+08:00",
- "reported_at": "2026-12-26T23:16:49+08:00"
+ "started_at": "2026-12-27T01:00:05+08:00",
+ "updated_at": "2026-12-27T01:04:42+08:00",
+ "last_completed_at": "2026-12-27T01:04:42+08:00",
+ "last_scheduled_completed_at": "2026-12-27T01:04:42+08:00",
+ "reported_at": "2026-12-27T01:04:43+08:00"
 }
