@@ -1,9 +1,9 @@
 {
- "alert_open": true,
+ "alert_open": false,
  "opened_at": "2026-12-26T20:39:50+00:00",
  "last_alert_at": "2026-12-27T00:58:07+00:00",
  "issue_number": 4,
- "last_check_at": "2026-12-27T00:58:07+00:00",
- "last_status": "stale",
- "closed_at": "2026-12-26T15:38:48+00:00"
+ "last_check_at": "2026-12-27T01:57:08+00:00",
+ "last_status": "ok",
+ "closed_at": "2026-12-27T01:57:08+00:00"
 }
