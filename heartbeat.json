@@ -1,11 +1,11 @@
 {
- "status": "completed",
+ "status": "failed",
  "mode": "scheduled",
- "exit_code": 0,
- "note": "",
- "started_at": "2026-12-30T21:57:16+08:00",
- "updated_at": "2026-12-30T22:02:02+08:00",
+ "exit_code": 1,
+ "note": "平台访问异常（参考链接）",
+ "started_at": "2026-12-31T09:15:44+08:00",
+ "updated_at": "2026-12-31T09:16:00+08:00",
  "last_completed_at": "2026-12-30T22:02:02+08:00",
  "last_scheduled_completed_at": "2026-12-30T22:02:02+08:00",
- "reported_at": "2026-12-30T22:02:03+08:00"
+ "reported_at": "2026-12-31T09:16:00+08:00"
 }
