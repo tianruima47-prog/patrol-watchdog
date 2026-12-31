@@ -3,9 +3,9 @@
  "mode": "scheduled",
  "exit_code": 0,
  "note": "详情受限降级（风控冷却至 09:00）；列表不完整，已禁止本轮价格异常提醒",
- "started_at": "2027-01-01T00:04:12+08:00",
- "updated_at": "2027-01-01T00:05:55+08:00",
- "last_completed_at": "2027-01-01T00:05:55+08:00",
- "last_scheduled_completed_at": "2027-01-01T00:05:55+08:00",
- "reported_at": "2027-01-01T00:05:55+08:00"
+ "started_at": "2027-01-01T00:30:02+08:00",
+ "updated_at": "2027-01-01T00:31:53+08:00",
+ "last_completed_at": "2027-01-01T00:31:53+08:00",
+ "last_scheduled_completed_at": "2027-01-01T00:31:53+08:00",
+ "reported_at": "2027-01-01T00:31:54+08:00"
 }
