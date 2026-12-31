@@ -3,9 +3,9 @@
  "mode": "scheduled",
  "exit_code": 0,
  "note": "详情受限降级（风控冷却至 09:00）",
- "started_at": "2026-12-31T10:31:53+08:00",
- "updated_at": "2026-12-31T10:32:19+08:00",
- "last_completed_at": "2026-12-31T10:32:19+08:00",
- "last_scheduled_completed_at": "2026-12-31T10:32:19+08:00",
- "reported_at": "2026-12-31T10:32:19+08:00"
+ "started_at": "2026-12-31T10:38:50+08:00",
+ "updated_at": "2026-12-31T10:39:14+08:00",
+ "last_completed_at": "2026-12-31T10:39:14+08:00",
+ "last_scheduled_completed_at": "2026-12-31T10:39:14+08:00",
+ "reported_at": "2026-12-31T10:39:14+08:00"
 }
