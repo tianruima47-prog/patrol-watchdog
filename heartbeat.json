@@ -1,11 +1,11 @@
 {
- "status": "completed",
+ "status": "failed",
  "mode": "scheduled",
- "exit_code": 0,
- "note": "风控冷却中（至 09:00），本轮跳过",
- "started_at": "2026-12-31T10:00:03+08:00",
- "updated_at": "2026-12-31T10:00:03+08:00",
+ "exit_code": 1,
+ "note": "详情受限降级（风控冷却至 09:00）",
+ "started_at": "2026-12-31T10:27:09+08:00",
+ "updated_at": "2026-12-31T10:27:09+08:00",
  "last_completed_at": "2026-12-31T10:00:03+08:00",
  "last_scheduled_completed_at": "2026-12-31T10:00:03+08:00",
- "reported_at": "2026-12-31T10:00:03+08:00"
+ "reported_at": "2026-12-31T10:27:09+08:00"
 }
