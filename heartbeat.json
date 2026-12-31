@@ -1,11 +1,11 @@
 {
- "status": "failed",
- "mode": "manual",
- "exit_code": 1,
- "note": "平台访问异常（参考链接）",
- "started_at": "2026-12-31T09:18:13+08:00",
- "updated_at": "2026-12-31T09:18:26+08:00",
- "last_completed_at": "2026-12-31T09:17:02+08:00",
- "last_scheduled_completed_at": "2026-12-31T09:17:02+08:00",
- "reported_at": "2026-12-31T09:18:26+08:00"
+ "status": "completed",
+ "mode": "scheduled",
+ "exit_code": 0,
+ "note": "风控冷却中（至 09:00），本轮跳过",
+ "started_at": "2026-12-31T10:00:03+08:00",
+ "updated_at": "2026-12-31T10:00:03+08:00",
+ "last_completed_at": "2026-12-31T10:00:03+08:00",
+ "last_scheduled_completed_at": "2026-12-31T10:00:03+08:00",
+ "reported_at": "2026-12-31T10:00:03+08:00"
 }
