@@ -1,11 +1,11 @@
 {
- "status": "failed",
+ "status": "completed",
  "mode": "scheduled",
- "exit_code": 1,
- "note": "登录过期",
- "started_at": "2026-12-31T10:28:49+08:00",
- "updated_at": "2026-12-31T10:29:23+08:00",
- "last_completed_at": "2026-12-31T10:00:03+08:00",
- "last_scheduled_completed_at": "2026-12-31T10:00:03+08:00",
- "reported_at": "2026-12-31T10:29:23+08:00"
+ "exit_code": 0,
+ "note": "详情受限降级（风控冷却至 09:00）",
+ "started_at": "2026-12-31T10:31:53+08:00",
+ "updated_at": "2026-12-31T10:32:19+08:00",
+ "last_completed_at": "2026-12-31T10:32:19+08:00",
+ "last_scheduled_completed_at": "2026-12-31T10:32:19+08:00",
+ "reported_at": "2026-12-31T10:32:19+08:00"
 }
