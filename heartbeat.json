@@ -1,11 +1,11 @@
 {
- "status": "completed",
+ "status": "failed",
  "mode": "scheduled",
- "exit_code": 0,
- "note": "",
- "started_at": "2027-01-02T18:30:04+08:00",
- "updated_at": "2027-01-02T18:30:28+08:00",
+ "exit_code": 1,
+ "note": "登录过期",
+ "started_at": "2027-01-02T20:30:04+08:00",
+ "updated_at": "2027-01-02T20:30:38+08:00",
  "last_completed_at": "2027-01-02T18:30:28+08:00",
  "last_scheduled_completed_at": "2027-01-02T18:30:28+08:00",
- "reported_at": "2027-01-02T18:30:29+08:00"
+ "reported_at": "2027-01-02T20:30:39+08:00"
 }
